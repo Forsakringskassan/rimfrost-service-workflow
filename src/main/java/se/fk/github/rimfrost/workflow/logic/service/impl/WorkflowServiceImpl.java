@@ -66,6 +66,9 @@ public class WorkflowServiceImpl implements WorkflowService
    @ConfigProperty(name = "rimfrost.handlaggning.default.handlaggning-id-typ")
    String handlaggningIdTyp;
 
+   @ConfigProperty(name = "handlaggning.api.base-url")
+   String handlaggningApiBaseUrl;
+
    @Override
    public YrkandeCreateResponse createYrkande(YrkandeCreateRequest request)
    {
@@ -121,7 +124,7 @@ public class WorkflowServiceImpl implements WorkflowService
    {
       try
       {
-         return handlaggningAdapter.readHandlaggning(handlaggningId);
+         return handlaggningAdapter.readHandlaggning(handlaggningApiBaseUrl, handlaggningId);
       }
       catch (HandlaggningException e)
       {
@@ -231,7 +234,7 @@ public class WorkflowServiceImpl implements WorkflowService
    {
       try
       {
-         handlaggningAdapter.updateHandlaggning(handlaggningUpdate);
+         handlaggningAdapter.updateHandlaggning(handlaggningApiBaseUrl, handlaggningUpdate);
       }
       catch (HandlaggningException e)
       {
