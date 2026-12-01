@@ -2,6 +2,19 @@
 
 Changelog of rimfrost-service-workflow.
 
+## 0.3.0 (2026-12-01)
+
+### Features
+
+-  pass handlaggningApiBaseUrl per call to HandlaggningAdapter ([f241e](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/f241ef3641274df) Ulf Slunga)  
+-  document handlaggningInstanceBaseUrl requirement in krav.md ([360b9](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/360b9fff323cbfa) Ulf Slunga)  
+-  add reverse-engineered requirements document ([d3148](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/d3148551708f9f2) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([8efc2](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/8efc251ff166d4f) renovate[bot])  
+## rimfrost-1_3 (2026-11-19)
+
 ## 0.2.7 (2026-11-19)
 
 ### Bug Fixes
