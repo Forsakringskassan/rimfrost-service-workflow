@@ -31,6 +31,7 @@
 - **RFSW-FR-01.5** Tjänsten ska persistent lagra `replyTo`-topic kopplat till handläggnings-ID i databasen innan handläggningsposten skickas till handläggningssystemet.
 - **RFSW-FR-01.6** Om lagring av `replyTo`-topic misslyckas ska skapad post rullas tillbaka och 500 returneras.
 - **RFSW-FR-01.7** Tjänsten ska skicka handläggnings- och yrkandeposter till handläggningssystemet via adaptern.
+- **RFSW-FR-01.12** Tjänsten ska skicka med bas-URL:en till handläggningssystemet (`handlaggning.api.base-url`) som ett explicit argument vid varje anrop till adaptern.
 - **RFSW-FR-01.8** Om uppdatering av handläggning misslyckas ska lagrat `replyTo`-topic tas bort och 500 returneras.
 - **RFSW-FR-01.9** Vid lyckat skapande ska tjänsten publicera ett processstart-meddelande på rätt Kafka-topic, härledd från `ingangtypId` via erbjudandetopic-adaptern.
 - **RFSW-FR-01.10** Om publicering av processstart-meddelande misslyckas ska felet loggas men 200 ändå returneras, så att anroparen kan försöka igen via omstartsendpointet.
@@ -41,6 +42,7 @@
 - **RFSW-FR-02.1** Tjänsten ska exponera ett endpoint `POST /handlaggning/{handlaggningId}/process` för att starta om en process utan att påverka befintlig ärendehistorik.
 - **RFSW-FR-02.2** Fältet `replyTo` är obligatoriskt i omstartsbegäran och får inte vara tomt; en begäran utan giltigt `replyTo` ska avvisas med 400.
 - **RFSW-FR-02.3** Om handläggnings-ID inte finns i handläggningssystemet ska 404 returneras.
+- **RFSW-FR-02.8** Tjänsten ska skicka med bas-URL:en till handläggningssystemet (`handlaggning.api.base-url`) som ett explicit argument vid varje anrop till adaptern.
 - **RFSW-FR-02.4** Det lagrade `replyTo`-topic ska uppdateras med det nya värdet från omstartsbegäran.
 - **RFSW-FR-02.5** Om uppdatering av `replyTo`-topic misslyckas ska 500 returneras.
 - **RFSW-FR-02.6** Tjänsten ska publicera ett processstart-meddelande på rätt Kafka-topic; om publiceringen misslyckas ska 500 returneras.
@@ -121,7 +123,7 @@ Handläggningens livscykel i detta system styrs av processflödet:
 
 ## 7. Integration med omgivande system
 
-**Handläggningssystem:** Tjänsten är beroende av handläggningssystemets API för att skapa och läsa handläggnings- och yrkandeposter. Bas-URL konfigureras statiskt via `handlaggning.api.base-url`.
+**Handläggningssystem:** Tjänsten är beroende av handläggningssystemets API för att skapa och läsa handläggnings- och yrkandeposter. Bas-URL konfigureras via `handlaggning.api.base-url` och skickas med som ett explicit argument per anrop till adaptern.
 
 **Erbjudandetopic-tjänst:** Tjänsten anropar erbjudandetopic-tjänsten för att mappa `ingangtypId` till rätt Kafka-processstart-topic. Bas-URL konfigureras via `erbjudande.topic.api.base-url`.
 
