@@ -32,8 +32,8 @@ public class KafkaProducer
       payload.setType(topic);
       payload.setSource("/service/workflow");
       payload.setTime(OffsetDateTime.now());
-      payload.setSpecversion(SpecVersion.V1);
-      payload.setKogitoproctype("BPMN");
+      payload.setSpecversion(SpecVersion.NUMBER_1_DOT_0);
+      payload.setKogitoproctype(KogitoProcType.BPMN);
       payload.setData(data);
 
       var metadata = OutgoingKafkaRecordMetadata.builder()
