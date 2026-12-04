@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-service-workflow.
 
+## 0.3.1 (2026-12-04)
+
+### Bug Fixes
+
+-  Bump rimfrost-process-asyncapi to 2.0.0 ([6f8f0](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/6f8f054db41dd5c) Lars Persson)  
+
 ## 0.3.0 (2026-12-01)
 
 ### Features
