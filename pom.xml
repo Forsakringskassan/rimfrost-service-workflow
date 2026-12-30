@@ -50,7 +50,7 @@
     <dependency>
       <groupId>se.fk.rimfrost</groupId>
       <artifactId>rimfrost-service-handlaggning-asyncapi</artifactId>
-      <version>1.0.0</version>
+      <version>1.1.1</version>
     </dependency>
     <dependency>
       <groupId>se.fk.rimfrost</groupId>
@@ -60,12 +60,12 @@
     <dependency>
       <groupId>se.fk.rimfrost.framework.erbjudande.topic</groupId>
       <artifactId>rimfrost-framework-erbjudande-topic-adapter</artifactId>
-      <version>0.0.4</version>
+      <version>0.1.0</version>
     </dependency>
     <dependency>
       <groupId>se.fk.rimfrost.framework.handlaggning</groupId>
       <artifactId>rimfrost-framework-handlaggning-adapter</artifactId>
-      <version>2.0.0</version>
+      <version>2.1.0</version>
     </dependency>
     <dependency>
       <groupId>io.quarkus</groupId>
