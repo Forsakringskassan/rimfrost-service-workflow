@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-service-workflow.
 
+## 0.4.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-service-handlaggning-asyncapi, rimfrost-framework-erbjudande-topic-adapter, rimfrost-framework-handlaggning-adapter ([0d1dd](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/0d1dded3eed8619) Ulf Slunga)  
+
 ## 0.4.0 (2026-12-28)
 
 ### Features
