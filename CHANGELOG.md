@@ -2,6 +2,16 @@
 
 Changelog of rimfrost-service-workflow.
 
+## 0.4.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([f757f](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/f757f5a76bb3fda) Ulf Slunga)  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([877ff](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/877ff1f9286a32d) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([a8aad](https://github.com/Forsakringskassan/rimfrost-service-workflow/commit/a8aad1b4709882c) renovate[bot])  
 ## 0.3.1 (2026-12-04)
 
 ### Bug Fixes
